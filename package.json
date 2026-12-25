@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 {
   "name": "new-portfolio",
   "version": "0.1.0",
@@ -62,4 +62,4 @@
     "typescript": "^5"
   }
 }
->>>>>>> 31553c8 (resume)
+
